@@ -1,0 +1,2 @@
+# Detecting-Abnormal-activities-in-online-examination-proctoring-system-using-pre-trained-CNNS
+This study presents a deep learning framework for detecting cheating in online exams using video analysis. It applies motion-based keyframe extraction and CNN models, including YOLOv5, to identify abnormal activities such as head movement, talking, multiple persons, and external device usage with high accuracy.
